@@ -23,6 +23,7 @@ def test_add_cart_badge_validation(playVD: PlayVD) -> None:
 
 @pytest.mark.vignesh
 @pytest.mark.add_cart
+@pytest.mark.demo_fail
 def test_add_cart_badge_validation_fail(playVD: PlayVD) -> None:
     main_page = MainPage(playVD=playVD)
     main_page.open_app(url=ConfigVD.URL.get(key="SauceLab")).login_to_app(

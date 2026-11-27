@@ -79,7 +79,7 @@ class RunnerVD:
         parallel_group_command: str = (
             "--dist loadfile" if ConfigVD.Pytest.is_parallel_group_by_file() else "--dist worksteal"
         )
-        tag_command: str = f"-m {tag_name}" if tag_name else ""
+        tag_command: str = f'-m "{tag_name}"' if tag_name else ""
         allure_json_command: str = f"--alluredir={allure_result} --allure-no-capture"
 
         headless_command: str = "" if ConfigVD.Browser.is_headless() else "--headed"
